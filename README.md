@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Maggie Moteno 👋
 
-<!--
-**MaggieMoteno/MaggieMoteno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Cybersecurity Analyst
 
-Here are some ideas to get you started:
+I am currently developing practical cybersecurity skills through hands-on labs, networking projects, and security investigations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am actively building my knowledge in:
+
+- Cybersecurity Operations
+- Network Security
+- Security Monitoring
+- Threat Detection
+- Incident Response
+- Linux
+- Networking Fundamentals
+
+## Current Training
+
+- Cybersecurity Bootcamp (Zaio)
+- TryHackMe Labs
+- GNS3 Networking Labs
+
+## Portfolio Projects
+
+### GNS3 Labs
+
+- Basic Network Connectivity Lab
+- Banking Network Asset Inventory Lab
+
+### TryHackMe
+
+- Humans as Attack Vectors
+
+### Skills
+
+- Wireshark
+- GNS3
+- Linux
+- Network Troubleshooting
+- Security Awareness
+- Phishing Analysis
+
+## Career Goal
+
+My goal is to begin my career as a Cybersecurity Analyst and continue developing expertise in security operations, threat analysis, and incident response.
+
+## Connect With Me
+
+- GitHub: https://github.com/MaggieMoteno
+- LinkedIn: www.linkedin.com/in/maggie-moteno-437088191
